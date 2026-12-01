@@ -34,9 +34,3 @@ AI & Software Engineer focused on LLMs, RAG Systems, and Machine Learning.
 <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 </div>
-
----
-
-<div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nagar22&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
